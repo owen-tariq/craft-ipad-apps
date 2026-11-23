@@ -326,11 +326,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/pdfcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.21.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PdfCraft-v0.21.1-iPad.ipa",
-      "size": 36775411,
+      "version": "0.22.0",
+      "versionDate": "2026-11-23",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PdfCraft-v0.22.0-iPad.ipa",
+      "size": 39807208,
       "versions": [
+        {
+          "version": "0.22.0",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PdfCraft-v0.22.0-iPad.ipa",
+          "size": 39807208,
+          "localizedDescription": "PdfCraft iPadOS build from v1.2.0; upstream version 0.22.0."
+        },
         {
           "version": "0.21.1",
           "date": "2026-11-15",
