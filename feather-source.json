@@ -78,11 +78,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/designcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.20.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DesignCraft-v0.20.1-iPad.ipa",
-      "size": 29259967,
+      "version": "0.21.1",
+      "versionDate": "2026-11-24",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DesignCraft-v0.21.1-iPad.ipa",
+      "size": 34183175,
       "versions": [
+        {
+          "version": "0.21.1",
+          "date": "2026-11-24",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DesignCraft-v0.21.1-iPad.ipa",
+          "size": 34183175,
+          "localizedDescription": "DesignCraft iPadOS build from v1.2.0; upstream version 0.21.1."
+        },
         {
           "version": "0.20.1",
           "date": "2026-11-15",
@@ -171,11 +178,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/effectcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.24.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/EffectCraft-v0.24.1-iPad.ipa",
-      "size": 24736234,
+      "version": "0.25.1",
+      "versionDate": "2026-11-24",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/EffectCraft-v0.25.1-iPad.ipa",
+      "size": 27063794,
       "versions": [
+        {
+          "version": "0.25.1",
+          "date": "2026-11-24",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/EffectCraft-v0.25.1-iPad.ipa",
+          "size": 27063794,
+          "localizedDescription": "EffectCraft iPadOS build from v1.2.0; upstream version 0.25.1."
+        },
         {
           "version": "0.24.1",
           "date": "2026-11-15",
