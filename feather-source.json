@@ -247,11 +247,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/wordcraft/main/assets/app-icon/wordcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.18.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/WordCraft-v0.18.1-iPad.ipa",
-      "size": 22809935,
+      "version": "0.19.1",
+      "versionDate": "2026-11-26",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/WordCraft-v0.19.1-iPad.ipa",
+      "size": 25159612,
       "versions": [
+        {
+          "version": "0.19.1",
+          "date": "2026-11-26",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/WordCraft-v0.19.1-iPad.ipa",
+          "size": 25159612,
+          "localizedDescription": "WordCraft iPadOS build from v1.2.0; upstream version 0.19.1."
+        },
         {
           "version": "0.18.1",
           "date": "2026-11-15",
@@ -309,11 +316,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/deckcraft/main/assets/app-icon/deckcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.18.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DeckCraft-v0.18.1-iPad.ipa",
-      "size": 12030484,
+      "version": "0.19.1",
+      "versionDate": "2026-11-26",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DeckCraft-v0.19.1-iPad.ipa",
+      "size": 12600937,
       "versions": [
+        {
+          "version": "0.19.1",
+          "date": "2026-11-26",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DeckCraft-v0.19.1-iPad.ipa",
+          "size": 12600937,
+          "localizedDescription": "DeckCraft iPadOS build from v1.2.0; upstream version 0.19.1."
+        },
         {
           "version": "0.18.1",
           "date": "2026-11-15",
