@@ -78,11 +78,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/designcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.21.1",
-      "versionDate": "2026-11-24",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DesignCraft-v0.21.1-iPad.ipa",
-      "size": 34183175,
+      "version": "0.22.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DesignCraft-v0.22.0-iPad.ipa",
+      "size": 34458439,
       "versions": [
+        {
+          "version": "0.22.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DesignCraft-v0.22.0-iPad.ipa",
+          "size": 34458439,
+          "localizedDescription": "DesignCraft iPadOS build from v1.2.0; upstream version 0.22.0."
+        },
         {
           "version": "0.21.1",
           "date": "2026-11-24",
@@ -116,11 +123,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/lightcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.21.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/LightCraft-v0.21.1-iPad.ipa",
-      "size": 76697385,
+      "version": "0.22.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/LightCraft-v0.22.0-iPad.ipa",
+      "size": 81867427,
       "versions": [
+        {
+          "version": "0.22.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/LightCraft-v0.22.0-iPad.ipa",
+          "size": 81867427,
+          "localizedDescription": "LightCraft iPadOS build from v1.2.0; upstream version 0.22.0."
+        },
         {
           "version": "0.21.1",
           "date": "2026-11-15",
@@ -147,11 +161,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/filmcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.20.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FilmCraft-v0.20.1-iPad.ipa",
-      "size": 17851316,
+      "version": "0.21.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FilmCraft-v0.21.0-iPad.ipa",
+      "size": 25780161,
       "versions": [
+        {
+          "version": "0.21.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FilmCraft-v0.21.0-iPad.ipa",
+          "size": 25780161,
+          "localizedDescription": "FilmCraft iPadOS build from v1.2.0; upstream version 0.21.0."
+        },
         {
           "version": "0.20.1",
           "date": "2026-11-15",
@@ -178,11 +199,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/effectcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.25.1",
-      "versionDate": "2026-11-24",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/EffectCraft-v0.25.1-iPad.ipa",
-      "size": 27063794,
+      "version": "0.26.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/EffectCraft-v0.26.0-iPad.ipa",
+      "size": 30735933,
       "versions": [
+        {
+          "version": "0.26.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/EffectCraft-v0.26.0-iPad.ipa",
+          "size": 30735933,
+          "localizedDescription": "EffectCraft iPadOS build from v1.2.0; upstream version 0.26.0."
+        },
         {
           "version": "0.25.1",
           "date": "2026-11-24",
@@ -285,11 +313,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/gridcraft/main/assets/app-icon/gridcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.19.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/GridCraft-v0.19.1-iPad.ipa",
-      "size": 10073890,
+      "version": "0.20.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/GridCraft-v0.20.0-iPad.ipa",
+      "size": 14867382,
       "versions": [
+        {
+          "version": "0.20.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/GridCraft-v0.20.0-iPad.ipa",
+          "size": 14867382,
+          "localizedDescription": "GridCraft iPadOS build from v1.2.0; upstream version 0.20.0."
+        },
         {
           "version": "0.19.1",
           "date": "2026-11-15",
@@ -316,11 +351,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/deckcraft/main/assets/app-icon/deckcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.19.1",
-      "versionDate": "2026-11-26",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DeckCraft-v0.19.1-iPad.ipa",
-      "size": 12600937,
+      "version": "0.20.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DeckCraft-v0.20.0-iPad.ipa",
+      "size": 14342190,
       "versions": [
+        {
+          "version": "0.20.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/DeckCraft-v0.20.0-iPad.ipa",
+          "size": 14342190,
+          "localizedDescription": "DeckCraft iPadOS build from v1.2.0; upstream version 0.20.0."
+        },
         {
           "version": "0.19.1",
           "date": "2026-11-26",
@@ -392,11 +434,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/soundcraft/main/assets/app-icon/soundcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.20.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/SoundCraft-v0.20.1-iPad.ipa",
-      "size": 7669128,
+      "version": "0.21.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/SoundCraft-v0.21.0-iPad.ipa",
+      "size": 12494746,
       "versions": [
+        {
+          "version": "0.21.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/SoundCraft-v0.21.0-iPad.ipa",
+          "size": 12494746,
+          "localizedDescription": "SoundCraft iPadOS build from v1.2.0; upstream version 0.21.0."
+        },
         {
           "version": "0.20.1",
           "date": "2026-11-15",
@@ -423,11 +472,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/cadcraft/main/assets/app-icon/cadcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.20.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/CADCraft-v0.20.1-iPad.ipa",
-      "size": 11653904,
+      "version": "0.21.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/CADCraft-v0.21.0-iPad.ipa",
+      "size": 18160668,
       "versions": [
+        {
+          "version": "0.21.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/CADCraft-v0.21.0-iPad.ipa",
+          "size": 18160668,
+          "localizedDescription": "CADCraft iPadOS build from v1.2.0; upstream version 0.21.0."
+        },
         {
           "version": "0.20.1",
           "date": "2026-11-15",
