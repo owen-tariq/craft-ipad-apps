@@ -47,11 +47,25 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/vectorcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.24.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/VectorCraft-v0.24.1-iPad.ipa",
-      "size": 40587184,
+      "version": "0.25.1",
+      "versionDate": "2026-12-03",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/VectorCraft-v0.25.1-iPad.ipa",
+      "size": 71032572,
       "versions": [
+        {
+          "version": "0.25.1",
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/VectorCraft-v0.25.1-iPad.ipa",
+          "size": 71032572,
+          "localizedDescription": "VectorCraft iPadOS build from v1.2.0; upstream version 0.25.1."
+        },
+        {
+          "version": "0.25.0",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/VectorCraft-v0.25.0-iPad.ipa",
+          "size": 70910549,
+          "localizedDescription": "VectorCraft iPadOS build from v1.2.0; upstream version 0.25.0."
+        },
         {
           "version": "0.24.1",
           "date": "2026-11-15",
@@ -244,11 +258,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/figcraft/main/assets/app-icon/figcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.18.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FigCraft-v0.18.1-iPad.ipa",
-      "size": 13261169,
+      "version": "0.19.0",
+      "versionDate": "2026-12-03",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FigCraft-v0.19.0-iPad.ipa",
+      "size": 15338826,
       "versions": [
+        {
+          "version": "0.19.0",
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FigCraft-v0.19.0-iPad.ipa",
+          "size": 15338826,
+          "localizedDescription": "FigCraft iPadOS build from v1.2.0; upstream version 0.19.0."
+        },
         {
           "version": "0.18.1",
           "date": "2026-11-15",
@@ -396,11 +417,32 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/pdfcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.22.0",
-      "versionDate": "2026-11-23",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PdfCraft-v0.22.0-iPad.ipa",
-      "size": 39807208,
+      "version": "0.23.2",
+      "versionDate": "2026-12-03",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PdfCraft-v0.23.2-iPad.ipa",
+      "size": 51951495,
       "versions": [
+        {
+          "version": "0.23.2",
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PdfCraft-v0.23.2-iPad.ipa",
+          "size": 51951495,
+          "localizedDescription": "PdfCraft iPadOS build from v1.2.0; upstream version 0.23.2."
+        },
+        {
+          "version": "0.23.1",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PdfCraft-v0.23.1-iPad.ipa",
+          "size": 51676591,
+          "localizedDescription": "PdfCraft iPadOS build from v1.2.0; upstream version 0.23.1."
+        },
+        {
+          "version": "0.23.0",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PdfCraft-v0.23.0-iPad.ipa",
+          "size": 51657934,
+          "localizedDescription": "PdfCraft iPadOS build from v1.2.0; upstream version 0.23.0."
+        },
         {
           "version": "0.22.0",
           "date": "2026-11-23",
