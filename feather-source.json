@@ -47,11 +47,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/vectorcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.25.1",
-      "versionDate": "2026-12-03",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/VectorCraft-v0.25.1-iPad.ipa",
-      "size": 71032572,
+      "version": "0.25.2",
+      "versionDate": "2026-12-04",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/VectorCraft-v0.25.2-iPad.ipa",
+      "size": 71110259,
       "versions": [
+        {
+          "version": "0.25.2",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/VectorCraft-v0.25.2-iPad.ipa",
+          "size": 71110259,
+          "localizedDescription": "VectorCraft iPadOS build from v1.2.0; upstream version 0.25.2."
+        },
         {
           "version": "0.25.1",
           "date": "2026-12-03",
