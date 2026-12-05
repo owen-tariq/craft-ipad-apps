@@ -303,11 +303,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/wordcraft/main/assets/app-icon/wordcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.19.1",
-      "versionDate": "2026-11-26",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/WordCraft-v0.19.1-iPad.ipa",
-      "size": 25159612,
+      "version": "0.20.1",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/WordCraft-v0.20.1-iPad.ipa",
+      "size": 42087955,
       "versions": [
+        {
+          "version": "0.20.1",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/WordCraft-v0.20.1-iPad.ipa",
+          "size": 42087955,
+          "localizedDescription": "WordCraft iPadOS build from v1.2.0; upstream version 0.20.1."
+        },
         {
           "version": "0.19.1",
           "date": "2026-11-26",
