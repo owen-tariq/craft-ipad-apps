@@ -16,11 +16,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/photocraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.23.1",
-      "versionDate": "2026-11-15",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PhotoCraft-v0.23.1-iPad.ipa",
-      "size": 18567854,
+      "version": "0.24.1",
+      "versionDate": "2026-12-06",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PhotoCraft-v0.24.1-iPad.ipa",
+      "size": 34607817,
       "versions": [
+        {
+          "version": "0.24.1",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PhotoCraft-v0.24.1-iPad.ipa",
+          "size": 34607817,
+          "localizedDescription": "PhotoCraft iPadOS build from v1.2.0; upstream version 0.24.1."
+        },
         {
           "version": "0.23.1",
           "date": "2026-11-15",
