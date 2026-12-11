@@ -16,11 +16,39 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/photocraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.24.1",
-      "versionDate": "2026-12-06",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PhotoCraft-v0.24.1-iPad.ipa",
-      "size": 34607817,
+      "version": "0.24.6",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PhotoCraft-v0.24.6-iPad.ipa",
+      "size": 37436975,
       "versions": [
+        {
+          "version": "0.24.6",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PhotoCraft-v0.24.6-iPad.ipa",
+          "size": 37436975,
+          "localizedDescription": "PhotoCraft iPadOS build from v1.2.0; upstream version 0.24.6."
+        },
+        {
+          "version": "0.24.5",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PhotoCraft-v0.24.5-iPad.ipa",
+          "size": 37426087,
+          "localizedDescription": "PhotoCraft iPadOS build from v1.2.0; upstream version 0.24.5."
+        },
+        {
+          "version": "0.24.4",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PhotoCraft-v0.24.4-iPad.ipa",
+          "size": 36042658,
+          "localizedDescription": "PhotoCraft iPadOS build from v1.2.0; upstream version 0.24.4."
+        },
+        {
+          "version": "0.24.3",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/PhotoCraft-v0.24.3-iPad.ipa",
+          "size": 34785402,
+          "localizedDescription": "PhotoCraft iPadOS build from v1.2.0; upstream version 0.24.3."
+        },
         {
           "version": "0.24.1",
           "date": "2026-12-06",
@@ -54,11 +82,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/vectorcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.25.2",
-      "versionDate": "2026-12-04",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/VectorCraft-v0.25.2-iPad.ipa",
-      "size": 71110259,
+      "version": "0.25.3",
+      "versionDate": "2026-12-07",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/VectorCraft-v0.25.3-iPad.ipa",
+      "size": 76438245,
       "versions": [
+        {
+          "version": "0.25.3",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/VectorCraft-v0.25.3-iPad.ipa",
+          "size": 76438245,
+          "localizedDescription": "VectorCraft iPadOS build from v1.2.0; upstream version 0.25.3."
+        },
         {
           "version": "0.25.2",
           "date": "2026-12-04",
@@ -189,11 +224,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/filmcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.21.0",
-      "versionDate": "2026-11-29",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FilmCraft-v0.21.0-iPad.ipa",
-      "size": 25780161,
+      "version": "0.21.1",
+      "versionDate": "2026-12-08",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FilmCraft-v0.21.1-iPad.ipa",
+      "size": 25789172,
       "versions": [
+        {
+          "version": "0.21.1",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FilmCraft-v0.21.1-iPad.ipa",
+          "size": 25789172,
+          "localizedDescription": "FilmCraft iPadOS build from v1.2.0; upstream version 0.21.1."
+        },
         {
           "version": "0.21.0",
           "date": "2026-11-29",
@@ -272,11 +314,18 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/figcraft/main/assets/app-icon/figcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.19.0",
-      "versionDate": "2026-12-03",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FigCraft-v0.19.0-iPad.ipa",
-      "size": 15338826,
+      "version": "0.20.0",
+      "versionDate": "2026-12-07",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FigCraft-v0.20.0-iPad.ipa",
+      "size": 15757720,
       "versions": [
+        {
+          "version": "0.20.0",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/FigCraft-v0.20.0-iPad.ipa",
+          "size": 15757720,
+          "localizedDescription": "FigCraft iPadOS build from v1.2.0; upstream version 0.20.0."
+        },
         {
           "version": "0.19.0",
           "date": "2026-12-03",
@@ -310,11 +359,25 @@
       "iconURL": "https://raw.githubusercontent.com/storytold/wordcraft/main/assets/app-icon/wordcraft-1024.png",
       "tintColor": "5865F2",
       "category": "productivity",
-      "version": "0.20.1",
-      "versionDate": "2026-12-05",
-      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/WordCraft-v0.20.1-iPad.ipa",
-      "size": 42087955,
+      "version": "0.21.0",
+      "versionDate": "2026-12-09",
+      "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/WordCraft-v0.21.0-iPad.ipa",
+      "size": 44440920,
       "versions": [
+        {
+          "version": "0.21.0",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/WordCraft-v0.21.0-iPad.ipa",
+          "size": 44440920,
+          "localizedDescription": "WordCraft iPadOS build from v1.2.0; upstream version 0.21.0."
+        },
+        {
+          "version": "0.20.2",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/owen-tariq/craft-ipad-apps/releases/download/v1.2.0/WordCraft-v0.20.2-iPad.ipa",
+          "size": 42868692,
+          "localizedDescription": "WordCraft iPadOS build from v1.2.0; upstream version 0.20.2."
+        },
         {
           "version": "0.20.1",
           "date": "2026-12-05",
